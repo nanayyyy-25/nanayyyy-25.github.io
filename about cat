@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+<style>
+    p{
+        color:rgb(255, 255, 255);
+        background-color: rgb(23, 151, 173);
+        font-size:medium;
+        font-style:inherit;
+    }
+    
+    h1{
+        color:rgb(255, 255, 237);
+        background-color: rgb(61, 116, 129);
+        font-size:x-large;
+        font-style:unset;
+        white-space-collapse: preserve;
+    }
+
+    h4{
+        color:rgb(255, 255, 237);
+        background-color: rgb(61, 116, 129);
+        font-size:small;
+        font-style:oblique
+    }
+</style>
+</html>
+<body>
+    <h1>Introducing my cats</h1>
+    <h4>ft. nanay</h4>
+    <h2>Ciko</h2>
+    <p>This is my cat name Ciko. he is one of my cats and had a lot of girls around the neighborhood. He also has brothers named Bubuy and Wowo that has the different color. Ciko is really loud and always play around the neighborhood with the other cats. Of course he once got into a big fight with other cats but he already used to it.</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNxbZa2LxhsKsE2KYDw-oaiTeDj6sYCvxWAuf58k4ZG30rRFDWejhn1xyYtZHRtGOUoRU&usqp=CAU" alt="a cat">                                                                                                                                        
+                                                                                                                                                                                           
+    <h2>Bubuy</h2>
+    <p>Bubuy is a few younger than Ciko. Bubuy still a teenager for me cause i dont know how to count cat's age. Bubuy has silver fur, black paws and really quiet, unlike Ciko's behavior. He really sweet and playful around me and my other family members.</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQahFUOL-zXNytgH3HS8eD2-46O34jC7QMyZw&s"  alt="a cat">
+
+
+    <h2>Wowo</h2>
+    <p>Wowo is the eldest among them. He has the dame fur as Bubuy but with pink paw that makes him looks cute despite his tough-boy face. Even though he has a tough-boy face, he is so clingy and really calm unlike Ciko's acts that always have fun with other girl cats, Wowo never find one cause he is too lazy to find one.</p>
+    <img src="https://www.dailypaws.com/thmb/uFBMHn4vnvrtWysQJeyqwGWjES4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/gray-tabby-american-shorthair_757090435-1-2000-3cdd3f48d0484c81a72fab47e9bff0f4.jpg" alt="a cat">
+</body>
+</html>
+</html>    
